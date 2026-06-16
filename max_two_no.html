@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>maximum between two number</h1>
+    <label for="">Enter first number: </label>
+    <input id="n1" type="number">
+    <br><br>
+
+     <label for="">Enter second number: </label>
+    <input id="n2" type="number">
+    <br><br>
+
+    <button onclick="getvalue()">output</button>
+    <h2 id="output"></h2>
+
+    <script>
+        function getvalue() {
+            let a = parseInt(document.getElementById("n1").value)
+            let b = parseInt(document.getElementById("n2").value)
+
+            if (a > b ) {
+                document.getElementById("output").innerHTML = "Maximum number is:"+a
+            }
+            else {
+                document.getElementById("output").innerHTML = "Maximum number is:"+b
+
+            }
+        }
+    </script>
+
+</body>
+
+</html>

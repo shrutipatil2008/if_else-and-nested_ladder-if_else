@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>grade system</h1>
+
+    <label for="">Enter percentage: </label>
+    <input id="p" type="number">
+    <br><br>
+
+    <button onclick="getvalue()">output</button>
+    <h2 id="output"></h2>
+
+    <script>
+        function getvalue() {
+            let per = parseInt(document.getElementById("p").value)
+
+            if (per >= 0 && per <= 100) {
+                if (per >= 75) {
+                    document.getElementById("output").innerHTML = "A+ with Dstinction "
+                }
+                else if (per >= 60) {
+                    document.getElementById("output").innerHTML = "A Grade "
+                }
+                else if (per >= 50) {
+                    document.getElementById("output").innerHTML = "B Grade "
+                }
+                else if (per >= 40) {
+                    document.getElementById("output").innerHTML = " C Grade "
+                }
+                else if (per >= 35) {
+                    document.getElementById("output").innerHTML = "D Grade"
+                }
+                else{
+                    
+                    document.getElementById("output").innerHTML = "Fail"
+
+                }
+            }
+            else {
+                document.getElementById("output").innerHTML = "Invalid input "
+
+            }
+
+        }
+    </script>
+
+</body>
+
+</html>

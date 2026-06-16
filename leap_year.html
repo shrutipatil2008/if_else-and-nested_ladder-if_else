@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>leap year</h1>
+    <label for="">Enter year: </label>
+    <input id="year" type="number">
+    <br><br>
+
+    <button onclick="getvalue()">output</button>
+    <h2 id="output"></h2>
+
+    <script>
+        function getvalue() {
+            let a = parseInt(document.getElementById("year").value)
+            if (a % 4 == 0) {
+                document.getElementById("output").innerHTML = "year is leap "
+            }
+            else {
+                document.getElementById("output").innerHTML = "year is not leap "
+
+            }
+        }
+    </script>
+</body>
+
+</html>

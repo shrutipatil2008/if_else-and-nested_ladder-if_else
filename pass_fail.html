@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>maximum between two number</h1>
+    <label for="">Enter percentage: </label>
+    <input id="p" type="number">
+    <br><br>
+
+    <button onclick="getvalue()">output</button>
+    <h2 id="output"></h2>
+
+    <script>
+        function getvalue() {
+            let a = parseInt(document.getElementById("p").value)
+
+            if (a >= 35 && a <= 100) {
+                document.getElementById("output").innerHTML = "pass" + a
+            }
+            else{
+                document.getElementById("output").innerHTML = "fail" + a
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>even odd number</h1>
+    <label>Enter number: </label>
+    <input id="num" type="number">
+    <br><br>
+
+    <button onclick="getvalue()">output</button>
+    <h2 id="output"></h2>
+
+    <script>
+        function getvalue() {
+            let num = parseInt(document.getElementById("num").value)
+            if (num % 2 == 0) {
+                document.getElementById("output").innerHTML = " number is even: "
+            }
+            else {
+                document.getElementById("output").innerHTML = " number is odd: "
+
+            }
+        }
+    </script>
+
+</body>
+
+</html>
